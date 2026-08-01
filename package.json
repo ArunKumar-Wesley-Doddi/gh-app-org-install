@@ -1,0 +1,18 @@
+{
+  "name": "gh-auto-install",
+  "version": "1.0.0",
+  "description": "Auto-installs a GitHub App into every new organization created on a GitHub Enterprise Server instance.",
+  "main": "server.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "dotenv": "^16.4.5",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
